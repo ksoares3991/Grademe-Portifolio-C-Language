@@ -1,8 +1,10 @@
+//#include <stdio.h>
+
 unsigned int lcm(unsigned int a, unsigned int b)
 {
-	int	candidate;
-	int	greater;
-	int	lower;
+	unsigned int	result;
+	unsigned int	greater;
+	unsigned int	lower;
 
 	if (a == 0 || b == 0)
 		return (0);
@@ -18,8 +20,18 @@ unsigned int lcm(unsigned int a, unsigned int b)
 	}
 	else
 		return (a);
-	candidate = greater;
-	while(!(candidate % lower == 0))
-		candidate += greater;
-	return (candidate);
+	result = greater;
+	while(!(result % lower == 0))
+		result += greater;
+
+	return (result);
 }
+
+/*int	main(void)
+{
+	unsigned int	n1 = ;
+	unsigned int	n2 = ;
+
+	printf("lcm: %u\n", lcm(n1, n2));
+	return (0);
+}*/
